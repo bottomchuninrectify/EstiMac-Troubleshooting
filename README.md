@@ -16,13 +16,6 @@
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# EstiMac Pro on Windows — setup & troubleshooting
-
-**EstiMac-Troubleshooting**
-
-Notes for users who need EstiMac Pro running on Windows — especially when estimac setup fails, updates break, or the app won't start.
-
----
 
 ## Get EstiMac Pro on Windows
 
